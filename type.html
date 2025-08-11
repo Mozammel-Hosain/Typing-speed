@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Typing count</title>
+        <link rel="stylesheet" href="styles.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+        <script src="script.js"></script>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    </head>
+    <body>
+        <div class="container">
+           <h1><i class="fa-solid fa-bolt"></i>Counting the word</h1>
+
+            <div class="stats">
+               <div class="stat-item">
+                <span class="stat-number" id="wpm">0</span>
+                <div class="stat-label">WPM</div>
+               </div>
+
+               <div class="stat-item">
+                <span class="stat-number" id="aquracy">100%</span>
+                <div class="stat-label">Aquracy</div>
+               </div>
+
+               <div class="stat-item">
+                <span class="stat-number" id="time">60</span>
+                <div class="stat-label">Time left</div>
+               </div>
+
+
+               <div class="stat-item">
+                <span class="stat-number" id="error">0</span>
+                <div class="stat-label">Errors</div>
+               </div>
+            </div>
+            <div class="dificulty-selector">
+                <button class="dificulty-btn active" data-time="60">1 minute</button>
+                <button class="dificulty-btn" data-time="120">2 minute</button>
+                <button class="dificulty-btn" data-time="180">3 minute</button>
+                <button class="dificulty-btn"data-time="240">4 minute</button>
+                <button class="dificulty-btn" data-time="300">5 minute</button>
+            </div>
+
+            <div class="progress-bar">
+                <div class="progress-fill" id="progress"></div>
+            </div>
+
+             <div class="text">
+                <div class="vissual-text" id="vissualization">Click 'start text' to begins the challange</div>
+            </div>
+
+
+            <div class="inputArea">
+                <textarea class="write" placeholder="Click 'start text' to begins the challange"></textarea>
+            </div>
+
+            <div class="button">
+                <button class="start">Start test</button>
+                <button class="reset">Reset</button>
+            </div>
+        </div>
+        
+        
+    </body>
+</html>
